@@ -17,8 +17,11 @@
 
         @include('Front.Partial.nav')
 
+        @yield("here")
+
 
         @yield('content')
+
 
 
         @include('Front.Partial.footer')

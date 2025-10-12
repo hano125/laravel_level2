@@ -14,6 +14,7 @@ use Inertia\Inertia;
 // });
 
 Route::view('/', 'Front/index');
+Route::view("about", "front.about")->name("about");
 
 require __DIR__ . '/settings.php';
 require __DIR__ . '/auth.php';
